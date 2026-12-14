@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/krea2-edit-forge-neo/releases).
 
+## v0.2.0 - Runs On reForge
+
+- **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6), which loads Krea 2 on ComfyUI's code; the extension adds only what reForge lacks and changes no reForge file
+- **Pictures in reForge's Reference images field** - up to three; the last one is the subject
+- **Every V2 control** - boosts, placement, fit and grounding, with the layout the V2 LoRAs were trained on (text, references, result) instead of reForge's own reference order
+- **Forge Neo unchanged** - edits work as in v0.1.0
+
 ## v0.1.0 - First Release
 
 - **Krea 2 Edit V2 accordion** in txt2img and img2img
