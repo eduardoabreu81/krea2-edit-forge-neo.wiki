@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/krea2-edit-forge-neo/releases).
 
+## v0.2.2 - Edits With Any Seed
+
+- **Cleaner edits with the seed that made the picture** - editing a picture with the seed and size that made it left traces of what was to change (a silver jacket turned green kept pink, purple and blue patches) and a slightly harsher picture. Any seed works now, on Forge Neo and on reForge. Edits with the same seed and settings as before come out different; text-to-image pictures stay the same, pixel for pixel
+- **With the accordion open** - the fix is part of the extension's own edit. With the accordion closed, the edit is Forge's and comes out as before
+
 ## v0.2.1 - Quiet On reForge
 
 - **No "not verified" notice on reForge** - reForge lists the extension among its verified third-party scripts, so the "is not verified with third-party scripts" notice it writes on every generation of other families no longer names it
