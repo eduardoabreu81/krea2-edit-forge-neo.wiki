@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/krea2-edit-forge-neo/releases).
 
+## v0.2.3 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.2.2 - Edits With Any Seed
 
 - **Cleaner edits with the seed that made the picture** - editing a picture with the seed and size that made it left traces of what was to change (a silver jacket turned green kept pink, purple and blue patches) and a slightly harsher picture. Any seed works now, on Forge Neo and on reForge. Edits with the same seed and settings as before come out different; text-to-image pictures stay the same, pixel for pixel
